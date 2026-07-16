@@ -1,0 +1,22 @@
+[project]
+name = "finetuning-large-language-models"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.0.0",
+    "lamini>=2.5.2",
+    "pandas>=3.0.3",
+    "peft>=0.19.1",
+    "python-dotenv>=1.2.2",
+    "setuptools<81",
+    "torch>=2.13.0",
+    "transformers>=5.13.1",
+    "trl>=1.8.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+]
